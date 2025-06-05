@@ -1,4 +1,4 @@
-# Inquiry Questions
+# **Inquiry Questions**
 * What does our government do when it comes to plastic waste?
    * _What rules has the government implemented_ 
    * _What practical initiatives have they taken?_
