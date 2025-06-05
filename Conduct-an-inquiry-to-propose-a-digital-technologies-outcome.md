@@ -11,3 +11,12 @@
    * _An interactive dashboard that communicates the levels of ocean plastics and its effects._ 
 * Social media and online communication.
    * _Film short videos promoting ocean and sea shore clean ups._ 
+# Inquiry Research
+
+Humans produce more than 400,000,000 metric tons of plastic every year, which is about the weight of every single human on the planet. However, only 0.5% of all that plastic enters the ocean, making the weight of plastic that goes into our oceans 2,000,000 metric tons. The rising levels of plastic have been projected to grow over time, according to a recent study by [theoceancleanup.com](https://theoceancleanup.com/) project.  
+
+The [Litter Act 1979](https://www.legislation.govt.nz/act/public/1979/0041/latest/DLM33082.html) states that territorial authorities can issue notices to residents inhabiting private land or land controlled by the crown requiring them to clear litter off that land. It also states that public authorities can create bylaws enforcing litter control under the Act, as well as allowing officers to issue infringement notices and an infringement fee for litter offences.  
+
+The enforcement of this act has been severely limited with local authorities finding difficulty in pursuing littering offences due to the inability to identify offenders and the relatively low fine amount which would usually range from $100 to $400.  
+
+Plastics have been known to decompose very slowly causing the plastic to break down into microscopic debris called ‘Microplastics’, usually ranging from sizes 0.1mm to 5mm.
