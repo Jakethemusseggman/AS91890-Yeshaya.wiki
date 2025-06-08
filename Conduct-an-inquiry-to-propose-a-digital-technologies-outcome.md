@@ -21,7 +21,7 @@ The [Litter Act 1979](https://www.legislation.govt.nz/act/public/1979/0041/lates
 The enforcement of this act has been severely limited with local authorities finding difficulty in pursuing littering offences due to the inability to identify offenders and the relatively low fine amount which would usually range from $100 to $400, depending on the amount of litter.
 
 > $100
-> Depositing litter of less than 1 liter.
+>> Depositing litter of less than 1 liter.
 
 > $300
 > Depositing litter from 1 to 20 liters by volume.
