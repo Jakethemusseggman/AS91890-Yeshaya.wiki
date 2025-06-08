@@ -22,15 +22,12 @@ The enforcement of this act has been severely limited with local authorities fin
 
 > $100
 >> Depositing litter of less than 1 liter.
-
 > $300
-> Depositing litter from 1 to 20 liters by volume.
-
+>> Depositing litter from 1 to 20 liters by volume.
 > $350
-> Depositing litter from 20 to 120 liters by volume OR depositing any litter in a council park or reserve.
-
+>> Depositing litter from 20 to 120 liters by volume OR depositing any litter in a council park or reserve.
 > $400
-> Depositing litter of more than 120 liters by volume OR depositing hazardous litter.
+>> Depositing litter of more than 120 liters by volume OR depositing hazardous litter.
 
 ### How is the World affected due to the amounts of plastics in our oceans?
 Plastics have been known to decompose very slowly causing the plastic to break down into microscopic debris called ‘Microplastics’, usually ranging from sizes 0.1mm to 5mm. Which can end up entering marine life, causing incredibly life-threatening diseases for humans. The accidental consumption of microplastics has been linked to cancer, breathing difficulties, skin diseases, birth defects, reproductive disorders, and many other life-threatening diseases.
