@@ -24,6 +24,7 @@ The enforcement of this act has been severely limited with local authorities fin
 
 The New Zealand government is actively working to reduce plastic waste through a multi-directional approach. This approach essentially focuses on the act of slowly phasing out hard-to-recycle and single-use plastics, implementing schemes directed toward product stewardship. The New Zealand government also promotes and supports initiatives directed toward innovative solutions for plastic waste reduction and recycling whilst participating in international efforts to address global plastic pollution.
 
+The phasing out of problematic plastics was to take place in 3 stages, starting in October 2022. Late 2022 would be about the time oxo-degradable and photo-degradable plastics such as PVC meat trays, polystyrene takeaway packaging were phased out. By mid 2023 the government would phase out single-use plastic produce bags, plastic straws, and non-compostable produce labels. As of recently (Mid 2025) the New Zealand government has began phasing out all other PVC, polystyrene food and drink packaging. It has been stated that further work is needed when it comes to single-use plastic cups and certain types of expanded polystyrene used to transport cold items or protect large items.
 
 
 ### How is the World affected due to the amounts of plastics in our oceans?
