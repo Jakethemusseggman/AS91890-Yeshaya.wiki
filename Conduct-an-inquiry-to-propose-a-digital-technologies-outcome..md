@@ -35,7 +35,7 @@ The Environment Minister has launched a $50 million plastic innovation fund to h
 
 ## How is the World affected due to the amounts of plastics in our oceans?
 
-Plastics have been known to decompose very slowly causing the plastic to break down into microscopic debris called ‘Microplastics’, usually ranging from sizes 0.1mm to 5mm. In some areas of the world, it has been reported that microplastics have been found in tap water or fountains whilst contaminating critical ingredients necessary for survival.
+1 - 2 million tonnes of plastic enter our oceans annually, affecting wildlife and ecosystems. Plastics have been known to decompose very slowly causing the plastic to break down into microscopic debris called ‘Microplastics’, usually ranging from sizes 0.1mm to 5mm. In some areas of the world, it has been reported that microplastics have been found in tap water or fountains whilst contaminating critical ingredients necessary for survival.
 
 Microplastics have been known to cause incredibly life-threatening diseases for humans. The accidental consumption of microplastics has been linked to cancer, breathing difficulties, skin diseases, birth defects, reproductive disorders, and many other life-threatening diseases. The presence of microplastics in the brain has been increasingly more possible due to inhalation in areas highly polluted by plastics and in turn affect overall brain health. Additionally, it's also becoming increasingly more common for microplastics to end up in the bloodstream of an individual. It has become dangerously more common for an individual to accidentally consume or inhale microplastics due to the recent surge in plastic production.
 
