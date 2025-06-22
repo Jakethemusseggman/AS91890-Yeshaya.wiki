@@ -1,16 +1,20 @@
 # Inquiry Questions
+
 * What does our government do when it comes to plastic waste?
    * _What rules has the government implemented?_ 
    * _What practical initiatives have they taken?_
 * How is the world affected due to the amounts of plastics in our oceans?
    * _what are the ocean plastics effects on humans, wildlife, and the environment in general?_
+
 # Potential Digital Outcomes
+
 * Documentary.
    * _A documentary about the effects of ocean plastics on humans, wildlife, and the environment._
 * Digital dashboard.
    * _An interactive dashboard that communicates the levels of ocean plastics and its effects._ 
 * Social media and online communication.
    * _Film short videos promoting ocean and sea shore clean ups._ 
+
 # Inquiry Research
 
 Plastic can either be synthetic or bio-based, synthetic plastics are made from chemicals derived from fossil fuels, primarily crude oil and natural gas whilst bio-based plastics come from renewable products such as carbohydrates, starch, vegetable fats and oils, bacteria and other biological substances. The process of manufacturing plastics can be quite complex due need for precise temperatures and pressure control, the variety of techniques necessary and also because of the potential for inconsistencies of the material produced. The first process necessary to manufacture plastic is to prepare the mold before casting the plastic into it. The mold must be prepared by coating the it with a release agent to facilitate demolding and is usually preheated to a temperature specific to a material. Then synthetic resin, which is the main component in plastic, is mixed with a curing agent and cast into the cast mold where it fills its cavity. The casting cures inside the mold until it solidifies, the mold is then opened and the solidified product is removed. Then casting artifacts such as sprues are removed or sanded away. And while many of the plastic manufacturing processes vary, this is likely one of the most common due to its low cost and versatility.
@@ -38,3 +42,4 @@ Microplastics have been known to cause incredibly life-threatening diseases for 
 Marine life have also been known to consume microplastics on a daily basis, in fact, the consumption of fish that have ingested microplastics is actually the most common way microplastics end up in our own body. Plastic debris, such as microplastics can be inhaled by marine animals, particularly those with respiratory systems that can filter particles. Many marine animals such as small fish, seals or turtles can end up becoming entangled by plastic waste which will restrict movement, cause injuries, and potentially drown the animal. Another way marine life is affected by plastic waste is by a process called "Bioaccumulation". Bioaccumulation is essentially when plastic accumulates in the tissues of marine organisms, which in turn, leads to toxic effects and potentially impacting their reproductive success.
 
 And due to these harmful environmental effects from the high amounts of plastic waste, it has led to negative economic impacts. The improper disposal of plastic waste can not only be damaging to the reputation of waste management corporations but it can also lead to negative impacts on the reputation of a country, an example of this damaged reputation toward a country can be seen in the current way China has been seen due to the high amounts of improper waste disposal therefore, giving China the reputation of a 'Third World Country'. The term 'Third World Country' is defined as a name for poorer countries of the world, according to the [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/third-world).
+
