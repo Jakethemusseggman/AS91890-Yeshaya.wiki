@@ -21,7 +21,9 @@ Plastic can either be synthetic or bio-based, synthetic plastics are made from c
 
 Humans produce more than 400,000,000 metric tons of plastic every year, which is about the weight of every single human on the planet. However, only 0.5% of all that plastic enters the ocean, making the weight of plastic that goes into our oceans 2,000,000 metric tons. The rising levels of plastic have been projected to grow over time, according to a recent study by [theoceancleanup.com](https://theoceancleanup.com/) project.
 
-One main reason for this high amount of plastic production per year is the global production of single-use plastics such as food packaging, bottles, and plastic containers. The mass production of plastics globally has been outpacing the development of robust waste management systems. Another big reason for this surge in plastic production is the inadequate waste management implemented by big waste management corporations, with a very small fraction of plastic waste actually being recycled whilst the rest is mismanaged, leading to the waste ending up in landfills, incinerated, or simply released into the environment. It has been estimated that we will have more plastics in our oceans than fish by the year 2050.
+One main reason for this high amount of plastic production per year is the global production of single-use plastics such as food packaging, bottles, and plastic containers. The mass production of plastics globally has been outpacing the development of robust waste management systems. Another big reason for this surge in plastic production is the inadequate waste management implemented by big waste management corporations, with a very small fraction of plastic waste actually being recycled whilst the rest is mismanaged, leading to the waste ending up in landfills, incinerated, or simply released into the environment. It has been estimated that we will have more plastics in our oceans than fish by the year 2050. 
+
+
 
 ## What does our government do when it comes to plastic waste?
 
