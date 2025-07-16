@@ -1,7 +1,8 @@
 # Inquiry Questions
 
 * How is plastic manufactured?
-   * _What are the effects of the current levels of plastic production?_
+   * _What are the current levels of plastic production?_
+   
 * What does our government do when it comes to plastic waste?
    * _What actions has the government implemented?_ 
    * _How effective have these implementations been when put into practice?_
@@ -23,9 +24,11 @@
 
 Plastic can either be synthetic or bio-based, synthetic plastics are made from chemicals derived from fossil fuels, primarily crude oil and natural gas whilst bio-based plastics come from renewable products such as carbohydrates, starch, vegetable fats and oils, bacteria and other biological substances. The process of manufacturing plastics can be quite complex due need for precise temperatures and pressure control, the variety of techniques necessary and also because of the potential for inconsistencies of the material produced. The first process necessary to manufacture plastic is to prepare the mold before casting the plastic into it. The mold must be prepared by coating the it with a release agent to facilitate demolding and is usually preheated to a temperature specific to a material. Then synthetic resin, which is the main component in plastic, is mixed with a curing agent and cast into the cast mold where it fills its cavity. The casting cures inside the mold until it solidifies, the mold is then opened and the solidified product is removed. Then casting artifacts such as sprues are removed or sanded away. And while many of the plastic manufacturing processes vary, this is likely one of the most common due to its low cost and versatility.
 
-### What are the effects of the current levels of plastic production?
+### What are the current levels of plastic production?
 
 Humans produce more than 400,000,000 metric tons of plastic every year, which is about the weight of every single human on the planet. However, only 0.5% of all that plastic enters the ocean, making the weight of plastic that goes into our oceans 2,000,000 metric tons. The rising levels of plastic have been projected to grow over time, according to a recent study by [theoceancleanup.com](https://theoceancleanup.com/) project.
+
+_Reasoning behind this such surge in plastic production_
 
 One main reason for this high amount of plastic production per year is the global production of single-use plastics such as food packaging, bottles, and plastic containers. The mass production of plastics globally has been outpacing the development of robust waste management systems. Another big reason for this surge in plastic production is the inadequate waste management implemented by big waste management corporations, with a very small fraction of plastic waste actually being recycled whilst the rest is mismanaged, leading to the waste ending up in landfills, incinerated, or simply released into the environment. It has been estimated that we will have more plastics in our oceans than fish by the year 2050. 
 
