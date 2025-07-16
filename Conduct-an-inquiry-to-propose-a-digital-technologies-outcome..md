@@ -27,7 +27,11 @@ One main reason for this high amount of plastic production per year is the globa
 
 ### The Litter Act 1979
 
-The [Litter Act 1979](https://www.legislation.govt.nz/act/public/1979/0041/latest/DLM33082.html) states that territorial authorities can issue notices to residents inhabiting private land or land controlled by the crown requiring them to clear litter off that land. It also states that public authorities can create bylaws enforcing litter control under the Act, as well as allowing officers to issue infringement notices or an infringement fee for litter offences, as the depositing of litter on public or private land without consent from the land owner is an offence. The enforcement of this act has been severely limited with local authorities finding difficulty in pursuing littering offences due to the inability to identify offenders and the relatively low fine amount which would usually range from $100 to $400, depending on the amount of litter or what kind.
+The [Litter Act 1979](https://www.legislation.govt.nz/act/public/1979/0041/latest/DLM33082.html) states that territorial authorities can issue notices to residents inhabiting private land or land controlled by the crown requiring them to clear litter off that land. It also states that public authorities can create bylaws enforcing litter control under the Act, as well as allowing officers to issue infringement notices or an infringement fee for litter offences, as the depositing of litter on public or private land without consent from the land owner is an offence. 
+
+_How effective have these implementations been when put into practice?_
+
+The enforcement of this act has been severely limited with local authorities finding difficulty in pursuing littering offences due to the inability to identify offenders and the relatively low fine amount which would usually range from $100 to $400, depending on the amount of litter or what kind.
 
 ### Waste Minimisation (Plastic and Related Products) Regulations 2022
 
