@@ -37,7 +37,11 @@ The enforcement of this act has been severely limited with local authorities fin
 
 The New Zealand government is actively working to reduce plastic waste through a multi-directional approach. This approach, formally named the [Waste Minimisation (Plastic and Related Products) Regulations 2022](https://legislation.govt.nz/regulation/public/2022/0069/13.0/whole.html#LMS654282) essentially focuses on the process of slowly phasing out hard-to-recycle and single-use plastics, implementing schemes directed toward product stewardship. The New Zealand government also promotes and supports initiatives directed toward innovative solutions for plastic waste reduction and recycling whilst participating in international efforts to address global plastic pollution.
 
+_How effective have these implementations been when put into practice?_
+
 The phasing out of problematic plastics was to take place in 3 stages, starting in October 2022. Late 2022 would be about the time oxo-degradable and photo-degradable plastics such as PVC meat trays, polystyrene takeaway packaging were phased out. By mid 2023 the government would phase out single-use plastic produce bags, plastic straws, and non-compostable produce labels. As of recently (Mid 2025) the New Zealand government has began phasing out all other PVC and polystyrene food and drink packaging. It has been stated that further work is needed when it comes to single-use plastic cups and certain types of expanded polystyrene used to transport cold items or protect large items.
+
+### Further governmental actions administered 
 
 The Environment Minister has launched a $50 million plastic innovation fund to help New Zealanders create new ways and rethink the ways we dispose and use plastics. The fund was opened in November 2021 with a wide range of applicants, research institutes, business sector groups, communities and Maori organizations all having the availability to apply. Many of the potentially implemented projects could include a switching out of materials, developing new recycling solutions or updating already existing technologies.
 
