@@ -1,1 +1,1 @@
-The utilization of AI tools has contributed to the development of this inquiry; please refer to _Credits_ for further information.
+The utilization of AI tools has contributed to the development of this inquiry; please refer to [_Credits_](https://github.com/Jakethemusseggman/AS91890-Yeshaya/wiki/Credits) for further information.
