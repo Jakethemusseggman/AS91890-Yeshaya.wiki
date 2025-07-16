@@ -1,1 +1,1 @@
-The utilization of AI tools have been implemented into the development of this inquiry, _see Credits_ 
+The utilization of AI tools has contributed to the development of this inquiry; please refer to _Credits_ for further information.
