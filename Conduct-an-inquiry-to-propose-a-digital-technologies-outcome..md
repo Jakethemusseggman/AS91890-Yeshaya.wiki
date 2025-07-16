@@ -25,7 +25,11 @@ One main reason for this high amount of plastic production per year is the globa
 
 ## What does our government do when it comes to plastic waste?
 
+### The Litter Act 1979.
+
 The [Litter Act 1979](https://www.legislation.govt.nz/act/public/1979/0041/latest/DLM33082.html) states that territorial authorities can issue notices to residents inhabiting private land or land controlled by the crown requiring them to clear litter off that land. It also states that public authorities can create bylaws enforcing litter control under the Act, as well as allowing officers to issue infringement notices or an infringement fee for litter offences, as the depositing of litter on public or private land without consent from the land owner is an offence. The enforcement of this act has been severely limited with local authorities finding difficulty in pursuing littering offences due to the inability to identify offenders and the relatively low fine amount which would usually range from $100 to $400, depending on the amount of litter or what kind.
+
+### Waste Minimisation (Plastic and Related Products)
 
 The New Zealand government is actively working to reduce plastic waste through a multi-directional approach. This approach, formally named the [Waste Minimisation (Plastic and Related Products) Regulations 2022](https://legislation.govt.nz/regulation/public/2022/0069/13.0/whole.html#LMS654282) essentially focuses on the process of slowly phasing out hard-to-recycle and single-use plastics, implementing schemes directed toward product stewardship. The New Zealand government also promotes and supports initiatives directed toward innovative solutions for plastic waste reduction and recycling whilst participating in international efforts to address global plastic pollution.
 
