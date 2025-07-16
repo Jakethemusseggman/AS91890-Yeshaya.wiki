@@ -2,3 +2,4 @@ In the development of this inquiry, AI tools have been utilized in order to assi
 
 Areas of use include:
 
+AI tools were utilized, so that the question"_How effective have these implementations been when put into practice?_"
