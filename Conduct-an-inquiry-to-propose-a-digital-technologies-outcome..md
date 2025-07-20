@@ -2,7 +2,6 @@
 
 * How is plastic manufactured?
    * _What are the current levels of plastic production?_
-   
 * What does our government do when it comes to plastic waste?
    * _What actions has the government implemented?_ 
    * _How effective have these implementations been when put into practice?_
