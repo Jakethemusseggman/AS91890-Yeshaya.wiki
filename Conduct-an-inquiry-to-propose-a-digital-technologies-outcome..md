@@ -25,7 +25,7 @@ Plastic can either be synthetic or bio-based, synthetic plastics are made from c
 
 ### What are the current levels of plastic production?
 
-Humans produce more than 400,000,000 metric tons of plastic every year, which is about the weight of every single human on the planet. However, only 0.5% of all that plastic enters the ocean, making the weight of plastic that goes into our oceans 2,000,000 metric tons. The rising levels of plastic have been projected to grow over time, according to a recent study by [theoceancleanup.com](https://theoceancleanup.com/) project.
+Humans produce more than 400,000,000 metric tons of plastic every year, which is about the weight of every single human on the planet. However, only 0.5% of all that plastic enters the ocean, making the weight of plastic that goes into our oceans 2,000,000 metric tons. The rising levels of plastic have been projected to grow over time, according to a recent study by [theoceancleanup.com](https://theoceancleanup.com/ocean-plastic-pollution-explained/) project.
 
 _Reasoning behind this such surge in plastic production_
 
