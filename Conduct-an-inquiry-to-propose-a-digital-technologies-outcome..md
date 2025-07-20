@@ -1,6 +1,3 @@
-
-<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/b0bd46be-0e97-4500-af4a-ff38862f9b2d" />
-
 # Inquiry Questions
 
 * How is plastic manufactured?
