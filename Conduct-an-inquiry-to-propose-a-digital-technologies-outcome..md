@@ -7,7 +7,7 @@
    * _What actions has the government implemented?_ 
    * _How effective have these implementations been when put into practice?_
 * How is the world affected due to the amounts of plastics in our oceans?
-   * _what are the ocean plastics effects on humans, wildlife, and the environment in general?_
+   * _What are the ocean plastics effects on humans, wildlife, and the environment in general?_
 
 # Potential Digital Outcomes
 
@@ -58,8 +58,12 @@ The Environment Minister has launched a $50 million plastic innovation fund to h
 
 1 - 2 million tonnes of plastic enter our oceans annually, affecting wildlife and ecosystems. Plastics have been known to decompose very slowly causing the plastic to break down into microscopic debris called ‘Microplastics’, usually ranging from sizes 0.1mm to 5mm. In some areas of the world, it has been reported that microplastics have been found in tap water or fountains whilst contaminating critical ingredients necessary for survival. The large presence of plastics in our oceans also contributes significantly to climate change due to its disruption of natural carbon sinks. A natural carbon sink is natural reservoir that absorbs carbon dioxide (CO2) from the atmosphere while releasing less carbon dioxide than it absorbs, effectively acting as a storage area for carbon, such as trees however, in this case it would be the ocean which is the largest carbon sink on Earth. 
 
+### What are the ocean plastics effects on humans, wildlife, and the environment in general?
+
 Microplastics have been known to cause incredibly life-threatening diseases for humans. The accidental consumption of microplastics has been linked to cancer, breathing difficulties, skin diseases, birth defects, reproductive disorders, and many other life-threatening diseases. The presence of microplastics in the brain has been increasingly more possible due to inhalation in areas highly polluted by plastics and in turn affect overall brain health. Additionally, it's also becoming increasingly more common for microplastics to end up in the bloodstream of an individual. It has become dangerously more common for an individual to accidentally consume or inhale microplastics due to the recent surge in plastic production.
 
 Marine life have also been known to consume microplastics on a daily basis, in fact, the consumption of fish that have ingested microplastics is actually the most common way microplastics end up in our own body. Plastic debris, such as microplastics can be inhaled by marine animals, particularly those with respiratory systems that can filter particles. Many marine animals such as small fish, seals or turtles can end up becoming entangled by plastic waste which will restrict movement, cause injuries, and potentially drown the animal. Another way marine life is affected by plastic waste is by a process called "Bioaccumulation". Bioaccumulation is essentially when plastic accumulates in the tissues of marine organisms, which in turn, leads to toxic effects and potentially impacting their reproductive success.
+
+### Economic effects
 
 And due to these harmful environmental effects from the high amounts of plastic waste, it has led to negative economic impacts. The improper disposal of plastic waste can not only be damaging to the reputation of waste management corporations but it can also lead to negative impacts on the reputation of a country, an example of this damaged reputation toward a country can be seen in the current way China has been seen due to the high amounts of improper waste disposal therefore, giving China the reputation of a 'Third World Country'. The term 'Third World Country' is defined as a name for poorer countries of the world, according to the [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/third-world). China is also the most plastic producing country in the world. China would account for 32% of global plastic production in 2021. Whilst the entire continent of North America is the second largest plastic producer which is responsible for about 18% of plastic production, followed by Europe.
