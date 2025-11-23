@@ -12,7 +12,7 @@
 
 | Week   | Completion Date | Achieved | Merit | Excellence | Done |
 | ------ | ---------- | -------- | ----- | ---------- | ---- |
-| Week 1 |            |          |       |            |      |
+| Week 1 | List Questions |          |       |            |      |
 | Week 2 |            |          |       |            |      |
 | Week 3 |            |          |       |            |      |
 | Week 4 |            |          |       |            |      |
