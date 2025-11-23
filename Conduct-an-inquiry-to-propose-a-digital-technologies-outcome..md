@@ -115,6 +115,6 @@ Source: https://www.researchgate.net/figure/World-plastics-production-per-countr
 
 ResearchGate
 
-Graph 1,2 and 3 are showing the amount of plastic pollution in the ocean in the year
+Graph 1,2 and 3 are showing the amount of plastic pollution in the ocean over the years and the amount of wastage produced by multiple countries and continents.
 
 # Proposition
