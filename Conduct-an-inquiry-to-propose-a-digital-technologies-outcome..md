@@ -86,6 +86,7 @@ The layout of the second website I found to be quite offputting and confusing as
 ### Research into Software or Hardware Needed for the Digital Outcome
 
 Interestingly, there are many websites you can find on the internet that actually helps create your own website for whatever purpose. Making a brand-new website has been made quite simple due to the availability of sites made to teach you how to create a website, usually giving the user a step-by-step guide to follow. One of the first steps in creating a website is finding a 'platform' to build it on. A platform in the context of the website building and put in simple terms is essentially, a digital space that provides the tools necessary to create, manage, and run your own website. The next step is to find a 'domain name' and a 'host' which will be explained in the link provided below. The third step in creating a website is to design it, this step is the most important while developing a website as you must consider what attracts people. No one wants a website that doesn't attract anyone, therefore, you must make sure it's accessible to all people, without confusion or unorganization. The layout and design of the website with the colours you choose to use will define the site and will leave an impression on the user, whether good or bad.
+
 [How to Make a Website | Step-by-Step Guide for Beginners (2021)](websitesetup.org)
 
 # Analysis
