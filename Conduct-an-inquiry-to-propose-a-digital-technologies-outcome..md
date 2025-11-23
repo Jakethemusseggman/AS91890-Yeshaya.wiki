@@ -79,7 +79,9 @@ And due to these harmful environmental effects from the high amounts of plastic 
 
 # Research into the Digital Outcome
 
-One website on plastic pollution I found that personally caught my attention was the "OceanCleanup" site. The website's clean design, smooth transitions, and drop-down menus gave the site a nice naval aesthetic. The designers use different background colours in order to seperate content in the website. All of the content is aligned in the center which makes it easier to read. The overall layout of the website is overall convenient and organized while still keeping an appealing appearance. For my website, I'll be attempting to follow a similar layout, design, and aesthetic to this one. The colours must remind the users of the ocean or of a beach so the topic of the website matches it's design. [theOceanCleanup.com](https://theoceancleanup.com/)
+One website on plastic pollution I found that personally caught my attention was the "OceanCleanup" site. The website's clean design, smooth transitions, and drop-down menus gave the site a nice naval aesthetic. The designers use different background colours in order to seperate content in the website. All of the content is aligned in the center which makes it easier to read. The overall layout of the website is overall convenient and organized while still keeping an appealing appearance. For my website, I'll be attempting to follow a similar layout, design, and aesthetic to this one. The colours must remind the users of the ocean or of a beach so the topic of the website matches it's design. 
+### Link to Website:
+[theOceanCleanup.com](https://theoceancleanup.com/)
 
 # Analysis
 
