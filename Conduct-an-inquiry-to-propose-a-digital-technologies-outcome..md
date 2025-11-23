@@ -91,7 +91,16 @@ Interestingly, there are many websites you can find on the internet that actuall
 
 # Analysis
 
+### Graph 1:
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/453bb175-ab95-4ae8-9660-8b366745dc53" />
+Source: https://www.statista.com/chart/32385/global-plastic-waste-production-by-application/?srsltid=AfmBOor9Fi1Yoft1QzBWKv29kRdyK57R2w0KK1ufVCf20vtSHPEJmjnh
+Statista
+### Graph 2:
+<img width="850" height="600" alt="image" src="https://github.com/user-attachments/assets/00a1be89-2797-4c06-b7c9-3ab9d8ba1bcb" />
+Source: https://ourworldindata.org/plastic-pollution
+Our Would in Data
 
+### Graph 3:
 
 # Proposition
  
