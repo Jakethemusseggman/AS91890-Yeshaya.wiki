@@ -12,11 +12,11 @@
 
 | Week   | Completion Date | Achieved | Merit | Excellence | Done |
 | ------ | ---------- | -------- | ----- | ---------- | ---- |
-| Week 1 |27th June|List Questions|       |            |      |
-| Week 2 |8th July|Research|       |            |      |
-| Week 3 |12th July|Analyze Info|       |            |      |
-| Week 4 |17th July|Proposal|       |            |      |
-| Week 5 |25th July|Summary and Linking          |       |            |      |
+| Week 1 |27th June|List Questions|       |            |Yes      |
+| Week 2 |8th July|Research|       |            |Yes      |
+| Week 3 |12th July|Analyze Info|       |            |Yes      |
+| Week 4 |17th July|Proposal|       |            |Yes      |
+| Week 5 |25th July|Summary and Linking          |       |            |Yes      |
 
 # Potential Digital Outcomes
 
@@ -151,6 +151,6 @@ Finally, my research on environmental impacts showed that plastics—especially 
 
 The combined evidence from scientific articles, graphs, government documents, and environmental organisations made the importance of effective communication extremely clear. All sources agree that while governments and industries are slowly responding, public awareness and education remain essential for meaningful change. If people understand where plastics come from, how much we produce, and the impacts on the planet, they can make better decisions about consumption, waste, and activism.
 
-Because of these findings, I decided that the most appropriate digital technologies outcome is a public-facing educational website. A website is accessible on all devices, one that can be updated regularly with the latest information, and supports visual, interactive learning (e.g., graphs, and videos). My research into existing websites showed what works well—such as clear design, ocean-themed colour palettes, and easy navigation—and what should be avoided, such as overwhelming text layouts or poor accessibility.
+Because of these findings, I decided that the most appropriate digital technologies outcome is a public-facing educational website. A website is accessible on all devices, one that can be updated regularly with the latest information, and supports visual, interactive learning (e.g., graphs and videos). My research into existing websites showed what works well, such as clear design, ocean-themed colour palettes, and easy navigation—and what should be avoided, such as overwhelming text layouts or poor accessibility.
 
 By integrating all my research, I concluded that a clean, accessible, visually appealing website would be the best way to communicate the scale of plastic pollution and educate users of all ages. This outcome directly responds to my findings that plastic waste continues to rise, government measures alone are not enough, and global health and ecosystems are already under threat. The website allows me to design an effective digital solution that spreads awareness and motivates positive behavioural change while staying easy and free for the public to use.
