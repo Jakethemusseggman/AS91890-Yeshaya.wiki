@@ -109,12 +109,18 @@ Our Would in Data
 
 ### Graph 3:
 
-<img width="850" height="470" alt="image" src="https://github.com/user-attachments/assets/be2bc3e2-d171-48a9-9b21-f1ceb6cdd939" />
+<img width="850" height="386" alt="image" src="https://github.com/user-attachments/assets/41c1866c-826e-4851-bac8-83e5d9d632fc" />
 
 Source: https://www.researchgate.net/figure/World-plastics-production-per-country-region_fig2_37654109
 
 ResearchGate
 
-Graph 1,2 and 3 are showing the amount of plastic pollution in the ocean over the years and the amount of wastage produced by multiple countries and continents.
+The three graphs together show a consistent pattern; global plastic production has rapidly increased for decades, leading to huge amounts of plastic waste, and this waste comes from a wide variety of industries and plastic types.
+The second graph (the long line chart from Our World in Data) shows that plastic production has grown from almost 0 million tonnes in 1950 to nearly 460 millions tonnes in 2019. This demonstrates a massive and continuous rise, with the steepest growth occuring after the year 2000. The takeaway: we are producing more plastic than ever before, and the trend is still climbing. 
+The first graph (Statista) connects to this by showing how plastic waste has grown from around 40 million tonnes in 1980 to nearly around 350–400 million tonnes by 2024. But the main focus of the graph in this case is the way it breaks the waste down into categories, showing us that packaging is the largest contributer at 155.9 million tonnes followed by consumer products, vehicles, textiles, construction, and electronics. This shows that waste growth mirrors production growth and that the largest source is single-use and short-lived plastics.
+The third set of pie charts explains who and what is driving this production: 90% of plastics are fossil-fuel based, meaning they rely on oil and gas. Only 8.3% come from recycled plastics, showing a major recycling gap. The main producing regions are: Asia (especially China) which is the dominant producer followed by Europe, North America, and others. The production is spread across many plastic types: PET, PE, PVC, PP, PS, PU, etc. This highlights that the global plastic system is overwhelmingly dependent on new, fossil-based plastics, not recycled or biobased alternatives. These graphs will help with the proposal of my digital outcome as they show the great increase in plastic and it shows that it will become more necessary to learn about these things.
+
+
+
 
 # Proposition
