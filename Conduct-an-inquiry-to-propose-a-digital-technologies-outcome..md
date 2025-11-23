@@ -115,12 +115,42 @@ Source: https://www.researchgate.net/figure/World-plastics-production-per-countr
 
 ResearchGate
 
-The three graphs together show a consistent pattern; global plastic production has rapidly increased for decades, leading to huge amounts of plastic waste, and this waste comes from a wide variety of industries and plastic types.
-The second graph (the long line chart from Our World in Data) shows that plastic production has grown from almost 0 million tonnes in 1950 to nearly 460 millions tonnes in 2019. This demonstrates a massive and continuous rise, with the steepest growth occuring after the year 2000. The takeaway: we are producing more plastic than ever before, and the trend is still climbing. 
-The first graph (Statista) connects to this by showing how plastic waste has grown from around 40 million tonnes in 1980 to nearly around 350–400 million tonnes by 2024. But the main focus of the graph in this case is the way it breaks the waste down into categories, showing us that packaging is the largest contributer at 155.9 million tonnes followed by consumer products, vehicles, textiles, construction, and electronics. This shows that waste growth mirrors production growth and that the largest source is single-use and short-lived plastics.
-The third set of pie charts explains who and what is driving this production: 90% of plastics are fossil-fuel based, meaning they rely on oil and gas. Only 8.3% come from recycled plastics, showing a major recycling gap. The main producing regions are: Asia (especially China) which is the dominant producer followed by Europe, North America, and others. The production is spread across many plastic types: PET, PE, PVC, PP, PS, PU, etc. This highlights that the global plastic system is overwhelmingly dependent on new, fossil-based plastics, not recycled or biobased alternatives. These graphs will help with the proposal of my digital outcome as they show the great increase in plastic and it shows that it will become more necessary to learn about these things.
+The three graphs together reveal a clear global trend: plastic production has dramatically increased over the past several decades, which has led to equally large increases in plastic waste. They also show which industries and regions contribute the most to this issue.
 
+Graph 2 (Our World in Data) illustrates the long-term rise in plastic production. It shows that global production has grown from nearly 0 million tonnes in 1950 to almost 460 million tonnes by 2019. Production accelerates rapidly after the year 2000, reflecting the worldwide explosion of mass-manufactured, low-cost plastics. This demonstrates that we are producing more plastic than at any time in history, with no sign of the trend slowing down.
 
+Graph 1 (Statista) links directly to this by showing how plastic waste has increased in parallel with production. Global plastic waste rose from around 40 million tonnes in 1980 to 350–400 million tonnes by 2024. This graph also breaks waste into categories, revealing that packaging is the largest source, contributing 155.9 million tonnes, followed by consumer products, vehicles, textiles, construction, and electronics. This highlights that the fastest-growing waste streams are short-lived, disposable plastics, especially single-use items.
 
+Graph 3 (ResearchGate) adds another layer of insight by showing what types of plastics are being produced and which regions produce the most. Approximately 90% of plastics are fossil-fuel based, meaning the industry is heavily dependent on oil and gas. Only 8.3% of plastics come from recycled sources, demonstrating a major global recycling gap. Regionally, Asia (especially China) dominates global plastic production, followed by Europe and North America. The chart also shows the diversity of plastic types—such as PET, PVC, PP, PS, and PU, indicating how widely plastics are used across industries.
 
-# Proposition
+These three graphs together show the scale, growth, and causes of the plastic pollution problem. They reveal that production keeps rising sharply, waste increases at the same rate as production, most plastics are still fossil-fuel based, not recycled. It also shows that single-use plastics are the biggest contributors and that most production comes from Asia, especially China
+
+This evidence supports the need for a digital outcome (such as a website or dashboard) that educates people on the issue. The graphs show that plastic pollution is increasing faster than governments and waste systems can handle, making public awareness more important than ever.
+
+### Proposition
+
+We will make a proposition to create a website dedicated to educating users about ocean plastic pollution. The website should be made for everyone to use on any device. I will make sure that the website also has the latest information in order that the users may be kept up to date. The website will not have any sort of paywall to get to it, the website will be fully open for the public to use so the message about plastic pollution may be spread. The users may leave reviews about the site so we can cater it to their needs.
+
+### Summary/Linking
+
+For my digital outcome, these were my main questions:
+
+* How is plastic manufactured?
+   * _What are the current levels of plastic production?_
+* What does our government do when it comes to plastic waste?
+   * _What actions has the government implemented?_ 
+   * _How effective have these implementations been when put into practice?_
+* How is the world affected due to the amounts of plastics in our oceans?
+   * _What are the ocean plastics effects on humans, wildlife, and the environment in general?_
+
+After conducting online research, several themes became clear. First, plastic production is still increasing rapidly, with more than 400 million tonnes produced every year. Most plastics are made using fossil fuels, and although bio-based plastics exist, they make up only a small percentage of global production. The graphs I analysed showed that plastic waste has grown at the same rate as production, and that single-use plastics particularly packaging are the biggest contributors.
+
+Next, I examined New Zealand’s government actions. Legislation such as the Litter Act 1979 and the Waste Minimisation (Plastic and Related Products) Regulations 2022 shows that New Zealand is attempting to phase out harmful plastics. However, the effectiveness of these measures is limited by enforcement difficulties and by how slowly behaviour change occurs. Although the government has introduced initiatives such as the $50 million Plastics Innovation Fund, plastic pollution remains a major challenge.
+
+Finally, my research on environmental impacts showed that plastics—especially microplastics—pose severe risks to humans, marine life, and ecosystems. Microplastics now appear in our water, seafood, and even in human bloodstreams. They also damage ocean ecosystems, harm wildlife through ingestion and entanglement, and disrupt the ocean’s role as a carbon sink, which worsens climate change. These findings highlight that plastic pollution is not only an environmental issue but also a health, economic, and global systems problem.
+
+The combined evidence from scientific articles, graphs, government documents, and environmental organisations made the importance of effective communication extremely clear. All sources agree that while governments and industries are slowly responding, public awareness and education remain essential for meaningful change. If people understand where plastics come from, how much we produce, and the impacts on the planet, they can make better decisions about consumption, waste, and activism.
+
+Because of these findings, I decided that the most appropriate digital technologies outcome is a public-facing educational website. A website is accessible on all devices, one that can be updated regularly with the latest information, and supports visual, interactive learning (e.g., graphs, and videos). My research into existing websites showed what works well—such as clear design, ocean-themed colour palettes, and easy navigation—and what should be avoided, such as overwhelming text layouts or poor accessibility.
+
+By integrating all my research, I concluded that a clean, accessible, visually appealing website would be the best way to communicate the scale of plastic pollution and educate users of all ages. This outcome directly responds to my findings that plastic waste continues to rise, government measures alone are not enough, and global health and ecosystems are already under threat. The website allows me to design an effective digital solution that spreads awareness and motivates positive behavioural change while staying easy and free for the public to use.
