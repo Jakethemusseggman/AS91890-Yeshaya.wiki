@@ -75,7 +75,7 @@ Marine life have also been known to consume microplastics on a daily basis, in f
 
 ### Economic effects of plastic pollution and/or production
 
-And due to these harmful environmental effects from the high amounts of plastic waste, it has led to negative economic impacts. The improper disposal of plastic waste can not only be damaging to the reputation of waste management corporations but it can also lead to negative impacts on the reputation of a country, an example of this damaged reputation toward a country can be seen in the current way China has been seen due to the high amounts of improper waste disposal therefore, giving China the reputation of a 'Third World Country'. The term 'Third World Country' is defined as a name for poorer countries of the world, according to the [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/third-world). China is also the most plastic producing country in the world. China would account for 32% of global plastic production in 2021. Whilst the entire continent of North America is the second largest plastic producer which is responsible for about 18% of plastic production, followed by Europe.
+And due to these harmful environmental effects from the high amounts of plastic waste, it has led to negative economic impacts. The improper disposal of plastic waste can not only be damaging to the reputation of waste management corporations but it can also lead to negative impacts on the reputation of a country, an example of this damaged reputation toward a country can be seen in the current way China has been seen due to the high amounts of improper waste disposal therefore, giving China the reputation of a 'Third World Country'. The term 'Third World Country' is defined as a name for poorer countries of the world, according to the [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/third-world). China is also the most plastic producing country in the world. Asia (without Japan) would account for 32% of global plastic production in 2005. Whilst the entire continent of North America is the second largest plastic producer which is responsible for about 18% of plastic production however, in the year 2005 they were responsible for 24%, followed by Europe.
 
 # Research into the Digital Outcome
 
@@ -92,15 +92,29 @@ Interestingly, there are many websites you can find on the internet that actuall
 # Analysis
 
 ### Graph 1:
-<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/453bb175-ab95-4ae8-9660-8b366745dc53" />
+
+<img width="850" height="600" alt="image" src="https://github.com/user-attachments/assets/453bb175-ab95-4ae8-9660-8b366745dc53" />
+
 Source: https://www.statista.com/chart/32385/global-plastic-waste-production-by-application/?srsltid=AfmBOor9Fi1Yoft1QzBWKv29kRdyK57R2w0KK1ufVCf20vtSHPEJmjnh
+
 Statista
+
 ### Graph 2:
+
 <img width="850" height="600" alt="image" src="https://github.com/user-attachments/assets/00a1be89-2797-4c06-b7c9-3ab9d8ba1bcb" />
+
 Source: https://ourworldindata.org/plastic-pollution
+
 Our Would in Data
 
 ### Graph 3:
 
+<img width="850" height="470" alt="image" src="https://github.com/user-attachments/assets/be2bc3e2-d171-48a9-9b21-f1ceb6cdd939" />
+
+Source: https://www.researchgate.net/figure/World-plastics-production-per-country-region_fig2_37654109
+
+ResearchGate
+
 # Proposition
  
+Graph 1,2 and 3 are showing the 
