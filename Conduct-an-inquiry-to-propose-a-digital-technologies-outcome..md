@@ -8,6 +8,16 @@
 * How is the world affected due to the amounts of plastics in our oceans?
    * _What are the ocean plastics effects on humans, wildlife, and the environment in general?_
 
+# Milestones
+
+| Week   | Completion Date | Achieved | Merit | Excellence | Done |
+| ------ | ---------- | -------- | ----- | ---------- | ---- |
+| Week 1 |            |          |       |            |      |
+| Week 2 |            |          |       |            |      |
+| Week 3 |            |          |       |            |      |
+| Week 4 |            |          |       |            |      |
+| Week 5 |            |          |       |            |      |
+
 # Potential Digital Outcomes
 
 * Documentary.
