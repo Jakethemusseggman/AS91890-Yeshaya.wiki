@@ -12,11 +12,11 @@
 
 | Week   | Completion Date | Achieved | Merit | Excellence | Done |
 | ------ | ---------- | -------- | ----- | ---------- | ---- |
-| Week 1 |            |List Questions|       |            |      |
-| Week 2 |            |Research|       |            |      |
-| Week 3 |            |Analyze|       |            |      |
-| Week 4 |            |Proposal|       |            |      |
-| Week 5 |            |Summary and Linking          |       |            |      |
+| Week 1 ||List Questions|       |            |      |
+| Week 2 ||Research|       |            |      |
+| Week 3 ||Analyze Info|       |            |      |
+| Week 4 ||Proposal|       |            |      |
+| Week 5 ||Summary and Linking          |       |            |      |
 
 # Potential Digital Outcomes
 
